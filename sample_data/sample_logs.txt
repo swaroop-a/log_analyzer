@@ -1,0 +1,29 @@
+2024-01-15 10:23:45.123 | ERROR    | sample_data.buggy_app:get_user:15 - KeyError: 42
+Traceback (most recent call last):
+  File "sample_data/buggy_app.py", line 15, in get_user
+    return self.db[user_id]
+KeyError: 42
+
+2024-01-15 10:24:01.456 | ERROR    | sample_data.buggy_app:compute_discount:26 - KeyError: 'purchases'
+Traceback (most recent call last):
+  File "sample_data/buggy_app.py", line 26, in compute_discount
+    purchases = user["purchases"]
+KeyError: 'purchases'
+
+2024-01-15 10:25:10.789 | ERROR    | sample_data.buggy_app:process:43 - KeyError: 'result'
+Traceback (most recent call last):
+  File "sample_data/buggy_app.py", line 43, in process
+    result = data["result"]
+KeyError: 'result'
+
+2024-01-15 10:26:00.001 | ERROR    | sample_data.buggy_app:divide:55 - ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "sample_data/buggy_app.py", line 55, in divide
+    return a / b
+ZeroDivisionError: division by zero
+
+2024-01-15 10:27:30.500 | ERROR    | sample_data.buggy_app:get_profile_picture:32 - AttributeError: 'dict' object has no attribute 'profile_picture'
+Traceback (most recent call last):
+  File "sample_data/buggy_app.py", line 32, in get_profile_picture
+    return user.profile_picture
+AttributeError: 'dict' object has no attribute 'profile_picture'
